@@ -1,0 +1,17 @@
+.app-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.loading,
+.empty-state {
+  text-align: center;
+  font-style: italic;
+  color: #888;
+  padding: 1rem;
+}

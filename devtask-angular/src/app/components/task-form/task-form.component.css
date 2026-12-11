@@ -1,0 +1,27 @@
+form {
+  display: flex;
+  gap: 0.5rem;
+  background-color: var(--bg-secondary, #2a2a35);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--border-color, #3f3f50);
+}
+
+input,
+select,
+button {
+  padding: 0.6rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color, #3f3f50);
+  background: var(--bg-primary, #1e1e24);
+  color: white;
+}
+
+input {
+  flex-grow: 1;
+}
+
+button[type='submit'] {
+  background-color: var(--brand-color, #646cff);
+  cursor: pointer;
+}  

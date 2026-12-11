@@ -1,0 +1,26 @@
+<div class="app-container">
+  <header>
+    <h1>DevTask <small>Angular Standalone</small></h1>
+  </header>
+
+  <app-task-form />
+
+  <app-task-filter (filtroCambiado)="alCambiarFiltro($event)" />
+
+  <main class="tasks-section">
+    @if (taskManager.cargando) {
+      <div class="loading">Cargando tareas desde el servidor...</div>
+    } @else {
+      <ul>
+        @for (tarea of taskManager.getTareas(); track tarea.id) {
+          <app-task-item
+            [tarea]="tarea"
+            (alternarEstado)="alAlternarEstado($event)"
+          />
+        } @empty {
+          <li class="empty-state">No hay tareas para el filtro seleccionado.</li>
+        }
+      </ul>
+    }
+  </main>
+</div>

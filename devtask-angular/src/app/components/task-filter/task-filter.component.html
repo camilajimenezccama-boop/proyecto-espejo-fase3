@@ -1,0 +1,12 @@
+<section class="filter-section">
+  @for (filtro of filtros; track filtro) {
+    <button
+      type="button"
+      class="btn-filtro"
+      [class.active]="esActivo(filtro)"
+      (click)="seleccionarFiltro(filtro)"
+    >
+      {{ filtro }}
+    </button>
+  }
+</section>

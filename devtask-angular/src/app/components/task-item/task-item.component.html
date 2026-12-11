@@ -1,0 +1,15 @@
+<li
+  class="item-tarea"
+  [class.completada]="tarea.completada"
+  [class.Alta]="tarea.prioridad === 'Alta'"
+  [class.Media]="tarea.prioridad === 'Media'"
+  [class.Baja]="tarea.prioridad === 'Baja'"
+>
+  <div class="info-tarea">
+    <span class="titulo">{{ tarea.titulo }}</span>
+    <span class="prioridad">Prioridad: {{ tarea.prioridad }}</span>
+  </div>
+  <button type="button" (click)="onCambiarEstado()">
+    {{ tarea.completada ? 'Marcar Pendiente' : 'Completar' }}
+  </button>
+</li>

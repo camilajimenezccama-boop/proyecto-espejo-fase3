@@ -1,0 +1,48 @@
+.item-tarea {
+  background-color: var(--bg-secondary, #2a2a35);
+  padding: 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 6px;
+  border-left: 5px solid var(--border-color, #3f3f50);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.item-tarea.Alta {
+  border-left-color: var(--high-priority, #ff4a4a);
+}
+
+.item-tarea.Media {
+  border-left-color: var(--med-priority, #ffb703);
+}
+
+.item-tarea.Baja {
+  border-left-color: var(--low-priority, #4caf50);
+}
+
+.completada .titulo {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.info-tarea {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.prioridad {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+button {
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  border: 1px solid var(--border-color, #3f3f50);
+  background: var(--bg-primary, #1e1e24);
+  color: white;
+  cursor: pointer;
+}

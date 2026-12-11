@@ -1,0 +1,16 @@
+<section class="form-section">
+  <form (submit)="onSubmit($event, inputTitulo, selectPrioridad)">
+    <input
+      #inputTitulo
+      type="text"
+      placeholder="¿Qué tienes que programar hoy?..."
+      required
+    />
+    <select #selectPrioridad>
+      <option value="Alta">Alta</option>
+      <option value="Media" selected>Media</option>
+      <option value="Baja">Baja</option>
+    </select>
+    <button type="submit">Añadir Tarea</button>
+  </form>
+</section>
